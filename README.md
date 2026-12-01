@@ -4,6 +4,7 @@
 
 **Validação type-safe de variáveis de ambiente — com inferência de tipos e zero dependências.**
 
+[![CI](https://img.shields.io/github/actions/workflow/status/RaihNoDev2/env-guard/ci.yml?style=for-the-badge&labelColor=0D1117&logo=github)](../../actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-DC5368?style=for-the-badge&labelColor=0D1117)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117)](https://www.typescriptlang.org)
 [![Zero deps](https://img.shields.io/badge/dependencies-0-9F3047?style=for-the-badge&labelColor=0D1117)](#)

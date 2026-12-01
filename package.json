@@ -1,0 +1,30 @@
+{
+  "name": "@raihnodev/env-guard",
+  "version": "1.0.0",
+  "description": "Validação type-safe de variáveis de ambiente com inferência de tipos, sem dependências.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["env", "environment", "config", "validation", "typescript", "dotenv", "zod-like"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/env-guard.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

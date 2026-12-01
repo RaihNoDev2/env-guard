@@ -1,0 +1,40 @@
+name: Sugerir uma funcionalidade
+description: Uma ideia para melhorar o projeto
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão! Descreva o problema antes da solução.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual problema isso resolve?
+      description: O contexto e a dor que a funcionalidade endereça.
+      placeholder: "Hoje, para fazer X preciso de Y passos..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Como você imagina a API/comportamento? Exemplos de uso ajudam.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Outras abordagens que você pensou.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmações
+      options:
+        - label: Procurei issues existentes e não encontrei uma sugestão igual
+          required: true
+        - label: Estou disposto(a) a abrir um PR para implementar
+          required: false
